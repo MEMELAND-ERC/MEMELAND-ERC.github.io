@@ -1,6 +1,10 @@
 project:
   type: website
   output-dir: docs/en
+  # The news listing uses the default banner as `image-placeholder`; Quarto
+  # does not copy placeholder images by itself, so publish the banners here.
+  resources:
+    - "Materials/photos/banners/*.jpg"
 
 profile:
   default: english

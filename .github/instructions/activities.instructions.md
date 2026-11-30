@@ -34,7 +34,9 @@ sidebar: false
 - `date-format: long` — always include exactly this
 - `date-modified: last-modified` — always include exactly this
 - `description:` — required; wrap in quotes; keep concise (≤ 200 characters)
-- `image:` — optional; relative path from the news file to the image in `Materials/photos/`; omit entirely if no real image is available
+- `image:` — optional; relative path from the news file to the image in `Materials/photos/`; omit entirely if no real image is available. The news page (`Activities/activities.qmd`, `image-placeholder`) then shows the default banner `Materials/photos/banners/memeland-news-banner.jpg` on the post's card. Never use a photo without permission to publish it.
+  - Exception: a hiring post (`recruitment` category) without a photo uses the team banner: set `image: "../../Materials/photos/banners/memeland-team-banner.jpg"` and add it in the body as an image block (see Image insertion) with the caption `: *AI-generated image for illustrative purposes only.*`
+  - Both banners are AI-generated illustrations with the official MEMELAND logo. Never generate or redraw the logo; use `Materials/Logos/MEMELAND.png`.
 - `categories:` — required; list of tags in square brackets (see Category tags below)
 - `vacancy_status:` — required for hiring posts; use `open` or `closed`
 - `expiry_date:` — optional for hiring posts; use `YYYY/MM/DD` for the application deadline
