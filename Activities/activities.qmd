@@ -6,6 +6,7 @@ listing:
   - id: news
     max-description-length: 500
     fields: [title, description, image, date, categories]
+    image-placeholder: "../Materials/photos/banners/memeland-news-banner.jpg"
     contents: "news"
     sort: "date desc" 
     type: grid

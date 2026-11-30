@@ -4,6 +4,7 @@ date: 2026/04/29
 date-format: long
 date-modified: last-modified
 description: "Eawag is looking for a postdoctoral researcher in organic geochemistry to join the MEMELAND team."
+image: "../../Materials/photos/banners/memeland-team-banner.jpg"
 categories: [eawag, recruitment]
 vacancy_status: closed
 expiry_date: 2026/05/30
@@ -19,6 +20,10 @@ sidebar: false
 
 🔗 **More info:** [Apply here](https://apply.refline.ch/673277/1354/pub/en/index.html)
 :::
+
+![MEMELAND recruitment banner.](../../Materials/photos/banners/memeland-team-banner.jpg){fig-align="center" fig-alt="MEMELAND banner with the project logo, a lake landscape and the text Be a part of our team!"}
+
+: *AI-generated image for illustrative purposes only.*
 
 ## We are recruiting!
 

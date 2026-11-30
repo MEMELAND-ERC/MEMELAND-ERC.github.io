@@ -4,6 +4,7 @@ date: 2026/08/12
 date-format: long
 date-modified: last-modified
 description: "MEMELAND is now on YouTube, with our first published video covering ORF media coverage."
+image: "../../Materials/photos/2026-memeland-youtube-channel.png"
 categories: [outreach, media]
 sidebar: false
 ---
@@ -11,6 +12,10 @@ sidebar: false
 MEMELAND now has an official YouTube channel:
 
 [MEMELAND YouTube channel](https://www.youtube.com/@MEMELAND-ERC)
+
+![The MEMELAND YouTube channel.](../../Materials/photos/2026-memeland-youtube-channel.png){fig-align="center" fig-alt="Header of the MEMELAND ERC Synergy 2025 YouTube channel with the MEMELAND logo, the handle @MEMELAND-ERC and a Subscribe button."}
+
+: *Screenshot of the MEMELAND YouTube channel, November 2026.*
 
 The channel currently includes a video with media coverage from ORF.
 

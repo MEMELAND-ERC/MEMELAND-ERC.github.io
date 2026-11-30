@@ -168,7 +168,7 @@ Load the relevant instruction file before writing any `.qmd` files:
 5. Handle the "Photo or image" field:
    - **If a URL was provided and is reachable:** download to `Materials/photos/`, update `image:` frontmatter, add image block in body with `fig-alt` and caption
    - **If a local file path was provided:** do NOT include an `image:` field — the path is on the submitter's machine and is inaccessible. This case should have been caught in Step A3; if it was not, omit the image entirely and note the omission in the PR description
-   - **If absent:** omit the `image:` field entirely
+   - **If absent:** omit the `image:` field entirely; the news page then shows the default MEMELAND banner. Exception: for a hiring post (`recruitment` category), use the team banner as described in `activities.instructions.md`
 
 **For Template 02 (content update):**
 1. Identify the `.qmd` file(s) from the page URL and selected languages
