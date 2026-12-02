@@ -60,7 +60,7 @@ Before reviewing, collect:
 | 9 | Content | Image path real or absent | ✅ PASS | |
 | 10 | Paths | News post location correct | ✅ PASS | |
 | 11 | Paths | Multilingual files present | ✅ PASS | |
-| 12 | Paths | activities.qmd not edited | ✅ PASS | |
+| 12 | Paths | activities.qmd not edited for a post | ✅ PASS | |
 | 13 | Paths | External URLs plausible | ✅ PASS | |
 | 14 | Paths | Image relative paths resolve | ✅ PASS | |
 | 15 | Workflow | Branch named correctly | ✅ PASS | |

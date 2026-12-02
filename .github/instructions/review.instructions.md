@@ -33,7 +33,7 @@ Report each item as **PASS** or **FLAG**.
 |-------|--------|
 | News post in correct location | `Activities/news/YYYY-slug.qmd` — lowercase kebab-case, date-prefixed |
 | Multilingual files all present | For multilingual page updates: all edited language files (`_<page>-en.qmd`, `_<page>-de.qmd`, etc.) are committed |
-| `Activities/activities.qmd` not hand-edited | This auto-listing container must not be modified |
+| `Activities/activities.qmd` not hand-edited | This auto-listing container must not be modified by a PR that adds, changes or removes a post. Changes to its listing settings are the maintainer's and are not flagged in maintainer PRs |
 | External URLs plausible | URLs in the file look valid |
 | Image relative paths resolve | Paths like `../../Materials/photos/...` resolve correctly from the file's location |
 

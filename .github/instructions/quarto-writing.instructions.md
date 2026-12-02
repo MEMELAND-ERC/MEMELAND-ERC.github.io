@@ -57,7 +57,7 @@ When updating a multilingual page, **edit the per-language `_<page>-<lang>.qmd` 
 News posts live in `Activities/news/` and are **English only**:
 - File name: `YYYY-short-description.qmd` (kebab-case, date-prefixed)
 - No per-language variants needed
-- The listing in `Activities/activities.qmd` is auto-generated — do NOT edit it
+- The listing in `Activities/activities.qmd` is auto-generated — do NOT edit it to add, change or remove a post (its listing settings are changed only by the maintainer)
 
 See [activities.instructions.md](activities.instructions.md) for full details.
 
@@ -123,7 +123,7 @@ Content here.
 
 ## What to never do
 
-- Do NOT edit `Activities/activities.qmd` (auto-listing container)
+- Do NOT edit `Activities/activities.qmd` (auto-listing container) when adding, changing or removing a post
 - Do NOT edit files in `docs/` directly
 - Do NOT use tabs in YAML frontmatter
 - Do NOT use `YYYY-MM-DD` date format in frontmatter (use `YYYY/MM/DD`)

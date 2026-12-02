@@ -38,7 +38,8 @@ categories: [uit]
 vacancy_status: open
 # ↑ Only for hiring posts. Use `open` or `closed`. When the position is filled,
 #   set `closed`: the post then moves from the news lists to the archive on the
-#   Work with us page.
+#   Work with us page, and its own page gets a "This position has been filled"
+#   box automatically. Do not add a notice by hand.
 
 expiry_date: 2030/01/31
 # ↑ Optional for hiring posts. Use the application deadline in YYYY/MM/DD format.
