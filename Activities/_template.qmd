@@ -36,7 +36,9 @@ categories: [uit]
 # For hiring posts, also add `recruitment` here and include the fields below.
 
 vacancy_status: open
-# ↑ Only for hiring posts. Use `open` or `closed`.
+# ↑ Only for hiring posts. Use `open` or `closed`. When the position is filled,
+#   set `closed`: the post then moves from the news lists to the archive on the
+#   Work with us page.
 
 expiry_date: 2030/01/31
 # ↑ Optional for hiring posts. Use the application deadline in YYYY/MM/DD format.

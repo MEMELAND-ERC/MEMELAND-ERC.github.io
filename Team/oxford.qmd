@@ -10,6 +10,8 @@ listing:
     contents: "../Activities/news/*.qmd"
     include:
       categories: "oxford"
+    exclude:
+      vacancy_status: closed
     sort: "date desc"
     type: grid
     grid-item-border: true

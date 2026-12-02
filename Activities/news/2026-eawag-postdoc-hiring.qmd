@@ -1,5 +1,5 @@
 ---
-title: "[FILLED] Eawag team is hiring a postdoctoral researcher in organic geochemistry"
+title: "Eawag team is hiring a postdoctoral researcher in organic geochemistry"
 date: 2026/04/29
 date-format: long
 date-modified: last-modified

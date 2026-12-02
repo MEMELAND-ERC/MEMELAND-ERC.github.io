@@ -39,6 +39,8 @@ sidebar: false
   - Both banners are AI-generated illustrations with the official MEMELAND logo. Never generate or redraw the logo; use `Materials/Logos/MEMELAND.png`.
 - `categories:` — required; list of tags in square brackets (see Category tags below)
 - `vacancy_status:` — required for hiring posts; use `open` or `closed`
+  - A post with `vacancy_status: closed` is archived: it disappears from the News page and the team pages and is listed only under "Closed Positions" on the Work with us page (`JoinUs/join_us.qmd`). The post's own page stays online, so links keep working.
+  - When a request says a position is filled or closed, set `vacancy_status: closed` and change nothing else. Do not add `[FILLED]` or similar to the title or description.
 - `expiry_date:` — optional for hiring posts; use `YYYY/MM/DD` for the application deadline
 - `sidebar: false` — always include
 

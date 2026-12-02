@@ -1,5 +1,5 @@
 ---
-title: "[FILLED] Join our MEMELAND team as a PhD Fellow. Application deadline: 16 August 2026"
+title: "Join our MEMELAND team as a PhD Fellow. Application deadline: 16 August 2026"
 date: 2026/08/03
 date-format: long
 date-modified: last-modified
