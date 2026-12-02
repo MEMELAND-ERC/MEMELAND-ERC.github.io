@@ -11,7 +11,7 @@ body:
     attributes:
       label: URL of the affected page
       description: Copy the address from your browser.
-      placeholder: "https://memeland-erc.github.io/en/..."
+      placeholder: "https://memeland.no/en/..."
     validations:
       required: true
 

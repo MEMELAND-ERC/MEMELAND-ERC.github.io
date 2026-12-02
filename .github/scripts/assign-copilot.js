@@ -17,10 +17,45 @@ const CUSTOM_INSTRUCTIONS = [
   'Implement the issue now; do not stop after writing a plan.',
   'Read all instructions in .github/ first, especially .github/agents/website-maintainer.agent.md.',
   'Read the issue comments as well as the issue text: the submitter or the maintainer may have added or corrected information there.',
+  'Read the issue and its comments with the GitHub MCP tools, never with web_fetch or a browser on github.com: a fetched issue page does not show which checkboxes are ticked.',
+  'The readiness check has already validated the issue fields and the language selection; the ticked checkboxes are listed below. Do not stop to question them.',
+  'Never revert or discard changes you have made. If something is still unclear after implementing, keep the changes and ask under "Open questions" in the PR summary; the maintainer reviews every draft PR.',
   'Work on the branch and draft PR provisioned by Copilot. Do not manually create a branch, commit, push, or open another PR.',
   'Change source files only: render only into _preview/, never change docs/ (it is rebuilt automatically after merge).',
   'Before finishing an implementation, verify that git status shows the intended changes and include <!-- copilot-implementation-attempted --> in the final PR summary.',
 ].join(' ');
+
+// Lists the ticked checkboxes of every checkbox section of the issue form, read
+// from the issue body via the API. Copilot gets this as authoritative input so
+// it never has to re-derive the checkbox state from a rendered web page.
+function checkboxSummary(body) {
+  const lines = (body || '').replace(/\r\n/g, '\n').split('\n');
+  const sections = [];
+  let current = null;
+  let inFence = false;
+
+  for (const line of lines) {
+    if (line.startsWith('```')) inFence = !inFence;
+    if (inFence) continue;
+    if (line.startsWith('### ')) {
+      current = { heading: line.slice(4).trim(), ticked: [], boxes: 0 };
+      sections.push(current);
+      continue;
+    }
+    const box = line.match(/^\s*- \[([ xX])\]\s*(.*)$/);
+    if (current && box) {
+      current.boxes += 1;
+      if (box[1] !== ' ') current.ticked.push(box[2].trim().replace(/\.$/, ''));
+    }
+  }
+
+  const summary = sections
+    .filter(({ boxes }) => boxes > 0)
+    .map(({ heading, ticked }) => `"${heading}": ${ticked.length ? ticked.join('; ') : 'none ticked'}.`);
+  return summary.length
+    ? `Ticked checkboxes in the issue (authoritative): ${summary.join(' ')} Every other checkbox is unticked.`
+    : '';
+}
 
 function labelNames(issue) {
   return (issue.labels || []).map((label) => (typeof label === 'string' ? label : label.name));
@@ -70,7 +105,7 @@ async function assignCopilot({ github, context, core, issueNumber, force = false
       target_repo: `${owner}/${repo}`,
       base_branch: 'main',
       custom_agent: 'website-maintainer',
-      custom_instructions: CUSTOM_INSTRUCTIONS,
+      custom_instructions: [CUSTOM_INSTRUCTIONS, checkboxSummary(issue.body)].filter(Boolean).join(' '),
       model: '',
     },
     headers: {
@@ -89,3 +124,4 @@ async function assignCopilot({ github, context, core, issueNumber, force = false
 
 module.exports = assignCopilot;
 module.exports.isCopilotAssigned = isCopilotAssigned;
+module.exports.checkboxSummary = checkboxSummary;
