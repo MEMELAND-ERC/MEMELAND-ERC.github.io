@@ -3,8 +3,13 @@ project:
   output-dir: docs/en
   # The news listing uses the default banner as `image-placeholder`; Quarto
   # does not copy placeholder images by itself, so publish the banners here.
+  # With `resources` set, Quarto also copies other folders into the output,
+  # so exclude the rendered sites (docs/ and _preview/); without this every
+  # language copies the others and the site grows with every rebuild.
   resources:
     - "Materials/photos/banners/*.jpg"
+    - "!docs/"
+    - "!_preview/"
 
 profile:
   default: english
