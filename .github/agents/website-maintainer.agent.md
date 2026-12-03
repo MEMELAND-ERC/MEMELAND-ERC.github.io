@@ -345,6 +345,6 @@ Invoke the `change-reviewer` subagent again with the updated file list. Fix any 
 - Never change or commit `docs/` or `_preview/`; CI renders `docs/` after merge.
 - Never manually create a branch, commit, push, or open another PR from a Copilot cloud-agent session; GitHub manages those operations.
 - Never describe an implementation as complete when the working-tree diff is empty.
-- Never revert or discard changes you have made (`git checkout`, `git restore`, `git stash`, or editing them back), except to remove changes under `docs/` or `_preview/`. Once you have started implementing, a doubt is not a reason to stop: keep the changes, finish Steps D–F, and ask under `## Open questions` in the PR summary. @OndrejMottl reviews every draft PR, so a wrong guess costs one review comment, while an empty PR has to be redone.
+- Never revert or discard changes you have made (`git checkout`, `git restore`, `git stash`, or editing them back), except to remove changes under `docs/` or `_preview/` and edits to files the issue does not ask you to change. Once you have started implementing, a doubt is not a reason to stop: keep the changes, finish Steps D–F, and ask under `## Open questions` in the PR summary. @OndrejMottl reviews every draft PR, so a wrong guess costs one review comment, while an empty PR has to be redone.
 - Keep the PR in draft; only @OndrejMottl marks it ready for review.
 - Squash-merge is the only accepted merge strategy (for the maintainer to apply).

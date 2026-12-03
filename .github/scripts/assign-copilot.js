@@ -19,7 +19,7 @@ const CUSTOM_INSTRUCTIONS = [
   'Read the issue comments as well as the issue text: the submitter or the maintainer may have added or corrected information there.',
   'Read the issue and its comments with the GitHub MCP tools, never with web_fetch or a browser on github.com: a fetched issue page does not show which checkboxes are ticked.',
   'The readiness check has already validated the issue fields and the language selection; the ticked checkboxes are listed below. Do not stop to question them.',
-  'Never revert or discard changes you have made. If something is still unclear after implementing, keep the changes and ask under "Open questions" in the PR summary; the maintainer reviews every draft PR.',
+  'Never revert or discard changes you have made to the files the issue asks you to change; you may undo changes under docs/ or _preview/ and edits to files the issue does not cover. If something is still unclear after implementing, keep the changes and ask under "Open questions" in the PR summary; the maintainer reviews every draft PR.',
   'Work on the branch and draft PR provisioned by Copilot. Do not manually create a branch, commit, push, or open another PR.',
   'Change source files only: render only into _preview/, never change docs/ (it is rebuilt automatically after merge).',
   'Before finishing an implementation, verify that git status shows the intended changes and include <!-- copilot-implementation-attempted --> in the final PR summary.',
