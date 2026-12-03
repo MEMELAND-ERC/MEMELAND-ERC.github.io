@@ -21,11 +21,12 @@ date-modified: last-modified
 description: "A brief summary shown in the news listing card (aim for under 200 characters)."
 # ↑ One or two sentences. This is what people see in the news grid BEFORE clicking through.
 
-image: "../Materials/photos/placeholder.jpg"
+image: "../../Materials/photos/placeholder.jpg"
 # ↑ Path to a photo shown as the card thumbnail in the listing.
 #   Place your photo in the Materials/photos/ folder and update the filename here.
-#   Example:  image: "../Materials/photos/coring/svalbard-coring-2026.jpg"
-#   You can leave the placeholder if you don't have a suitable image yet.
+#   Example:  image: "../../Materials/photos/coring/svalbard-coring-2026.jpg"
+#   No suitable image yet? Delete this line: the card then shows the default
+#   news banner. (placeholder.jpg does not exist; do not leave it in.)
 
 categories: [uit]
 # ↑ Tags used for filtering. Use as many as you like, separated by commas.
@@ -33,15 +34,16 @@ categories: [uit]
 #   Team tags that also appear on team pages: uit | oxford | eawag | salzburg | cuni
 #   You can mix both:  [coring, fieldwork, uit, oxford]
 
-# For hiring posts, also add `recruitment` here and include the fields below.
+# For hiring posts, also add `recruitment` here and uncomment the two fields below
+# (delete the leading `# `). Leave them commented out for all other posts.
 
-vacancy_status: open
+# vacancy_status: open
 # ↑ Only for hiring posts. Use `open` or `closed`. When the position is filled,
 #   set `closed`: the post then moves from the news lists to the archive on the
 #   Work with us page, and its own page gets a "This position has been filled"
 #   box automatically. Do not add a notice by hand.
 
-expiry_date: 2030/01/31
+# expiry_date: 2030/01/31
 # ↑ Optional for hiring posts. Use the application deadline in YYYY/MM/DD format.
 
 sidebar: false
@@ -85,7 +87,7 @@ the programme, speakers, key findings, or outcomes.
 
      Single image, centred, with a caption:
 
-     ![A scientist lowering a sediment corer through ice on a frozen lake in Svalbard.](../Materials/photos/your-photo.jpg){fig-align="center" fig-alt="A scientist lowering a sediment corer through ice on a frozen lake in Svalbard."}
+     ![A scientist lowering a sediment corer through ice on a frozen lake in Svalbard.](../../Materials/photos/your-photo.jpg){fig-align="center" fig-alt="A scientist lowering a sediment corer through ice on a frozen lake in Svalbard."}
 
      To add a visible caption underneath the image, add it after the closing }:
      : *Caption text here.*
@@ -93,13 +95,13 @@ the programme, speakers, key findings, or outcomes.
      Two images side by side:
 
      ::: {layout-ncol=2}
-     ![Left image alt text.](../Materials/photos/photo1.jpg)
+     ![Left image alt text.](../../Materials/photos/photo1.jpg)
 
-     ![Right image alt text.](../Materials/photos/photo2.jpg)
+     ![Right image alt text.](../../Materials/photos/photo2.jpg)
      :::
 -->
 
-![Replace this with a description of your photo.](../Materials/photos/placeholder.jpg){fig-align="center" fig-alt="Replace this with a description of your photo."}
+![Replace this with a description of your photo.](../../Materials/photos/placeholder.jpg){fig-align="center" fig-alt="Replace this with a description of your photo."}
 
 : *Caption: describe what is shown in the photo and credit the photographer if relevant.*
 
