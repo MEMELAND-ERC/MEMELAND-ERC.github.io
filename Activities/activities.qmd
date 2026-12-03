@@ -8,6 +8,8 @@ listing:
     fields: [title, description, image, date, categories]
     image-placeholder: "../Materials/photos/banners/memeland-news-banner.jpg"
     contents: "news"
+    exclude:
+      vacancy_status: closed
     sort: "date desc" 
     type: grid
     grid-item-border: true

@@ -39,6 +39,8 @@ sidebar: false
   - Both banners are AI-generated illustrations with the official MEMELAND logo. Never generate or redraw the logo; use `Materials/Logos/MEMELAND.png`.
 - `categories:` — required; list of tags in square brackets (see Category tags below)
 - `vacancy_status:` — required for hiring posts; use `open` or `closed`
+  - A post with `vacancy_status: closed` is archived: it disappears from the News page and the team pages and is listed only under "Closed Positions" on the Work with us page (`JoinUs/join_us.qmd`). The post's own page stays online, so links keep working, and gets a "This position has been filled" box at the top automatically (`_filters/vacancy-closed-notice.lua`, enabled for all posts in `Activities/news/_metadata.yml`).
+  - When a request says a position is filled or closed, set `vacancy_status: closed` and change nothing else. Do not add `[FILLED]`, a notice of your own, or similar to the title, description or body.
 - `expiry_date:` — optional for hiring posts; use `YYYY/MM/DD` for the application deadline
 - `sidebar: false` — always include
 
@@ -123,9 +125,9 @@ Describe registration, contact, or next steps.
 
 ## Listing auto-discovery
 
-`Activities/activities.qmd` lists all files in `Activities/news/` automatically via Quarto's listing feature.
+`Activities/activities.qmd` lists all files in `Activities/news/` automatically via Quarto's listing feature, except hiring posts with `vacancy_status: closed` (see Frontmatter rules).
 
-**Do NOT edit `Activities/activities.qmd`** — posts appear in the listing as soon as the file is placed in `Activities/news/` and the site is rendered.
+**Do NOT edit `Activities/activities.qmd` to add, change or remove a post** — posts appear in the listing as soon as the file is placed in `Activities/news/` and the site is rendered. Its listing settings are changed only by the maintainer.
 
 ## Reference files
 

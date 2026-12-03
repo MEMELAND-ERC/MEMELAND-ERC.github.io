@@ -33,7 +33,7 @@ Report each item as **PASS** or **FLAG**.
 |-------|--------|
 | News post in correct location | `Activities/news/YYYY-slug.qmd` — lowercase kebab-case, date-prefixed |
 | Multilingual files all present | For multilingual page updates: all edited language files (`_<page>-en.qmd`, `_<page>-de.qmd`, etc.) are committed |
-| `Activities/activities.qmd` not hand-edited | This auto-listing container must not be modified |
+| `Activities/activities.qmd` not hand-edited | This auto-listing container must not be modified by a PR that adds, changes or removes a post. Changes to its listing settings are the maintainer's and are not flagged in maintainer PRs |
 | External URLs plausible | URLs in the file look valid |
 | Image relative paths resolve | Paths like `../../Materials/photos/...` resolve correctly from the file's location |
 
@@ -61,7 +61,7 @@ Report each item as **PASS** or **FLAG**.
 | Check | Detail |
 |-------|--------|
 | HTML file exists and is non-empty | Expected output file(s) in `_preview/<lang>/` exist and are not empty |
-| News post appears in listing | `_preview/en/Activities/activities.html` contains the new post title |
+| News post appears in listing | `_preview/en/Activities/activities.html` contains the new post title; for a post with `vacancy_status: closed`, `_preview/en/JoinUs/join_us.html` contains it instead and `activities.html` must not |
 | Images render | `<img>` src attributes in HTML resolve (no broken image references) |
 | No Quarto error banners | No `"Error:"` or `"Warning:"` banners visible in the rendered HTML body |
 | Language pages render | For multilingual updates: check that each updated language's HTML in `_preview/<lang>/` contains the new text |

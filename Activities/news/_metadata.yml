@@ -1,0 +1,5 @@
+# Applies to every news post in this folder.
+# Adds a "This position has been filled" box to hiring posts with
+# `vacancy_status: closed` (see _filters/vacancy-closed-notice.lua).
+filters:
+  - ../../_filters/vacancy-closed-notice.lua
