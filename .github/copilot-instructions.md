@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This repository hosts the **MEMELAND** website at <https://memeland-erc.github.io/>.
+This repository hosts the **MEMELAND** website at <https://memeland.no/> (served by GitHub Pages; the old address <https://memeland-erc.github.io/> redirects there).
 MEMELAND is a European Research Council (ERC) project studying lake sediment archives across Europe.
 The website is maintained by @OndrejMottl. Content is primarily submitted by Yulia Mun (project coordinator) and team members via GitHub Issues.
 

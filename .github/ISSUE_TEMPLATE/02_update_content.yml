@@ -17,7 +17,7 @@ body:
     attributes:
       label: URL of the page to update
       description: Copy the address from your browser.
-      placeholder: "https://memeland-erc.github.io/en/About/about.html"
+      placeholder: "https://memeland.no/en/About/about.html"
     validations:
       required: true
 
