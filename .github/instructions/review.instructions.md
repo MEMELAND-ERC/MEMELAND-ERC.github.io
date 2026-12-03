@@ -61,7 +61,7 @@ Report each item as **PASS** or **FLAG**.
 | Check | Detail |
 |-------|--------|
 | HTML file exists and is non-empty | Expected output file(s) in `_preview/<lang>/` exist and are not empty |
-| News post appears in listing | `_preview/en/Activities/activities.html` contains the new post title |
+| News post appears in listing | `_preview/en/Activities/activities.html` contains the new post title; for a post with `vacancy_status: closed`, `_preview/en/JoinUs/join_us.html` contains it instead and `activities.html` must not |
 | Images render | `<img>` src attributes in HTML resolve (no broken image references) |
 | No Quarto error banners | No `"Error:"` or `"Warning:"` banners visible in the rendered HTML body |
 | Language pages render | For multilingual updates: check that each updated language's HTML in `_preview/<lang>/` contains the new text |
