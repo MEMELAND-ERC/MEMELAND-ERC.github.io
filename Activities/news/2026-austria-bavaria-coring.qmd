@@ -1,9 +1,10 @@
 ---
 title: "One Year in the Field: MEMELAND Coring Campaigns across Austria and Southern Germany"
-date: 2026/06/01
+date: 2026/12/15
 date-format: long
 date-modified: last-modified
 description: "It began with a test of our newly built coring platform “Eva” and has turned into more than 20 lakes cored across Austria and Bavaria one year later."
+image: "../../Materials/photos/2026-austria-bavaria-coring-1.jpg"
 categories: [uit, eawag, salzburg, fieldwork, coring]
 sidebar: false
 ---
@@ -33,3 +34,17 @@ The lakes cored differed a lot in size, depth and origin, and so did their sedim
 ## Thanks
 
 None of this would have been possible without the many helping hands: PhD students from our own university and from partner institutions, and colleagues from TUM Munich (including the Limnologische Forschungsstation Iffeldorf), the University of Jena, Eawag, and UiT The Arctic University of Norway in Tromsø. Thank you!
+
+## Photos
+
+![The coring team after a successful first week of testing the newly built coring platform Eva.](../../Materials/photos/2026-austria-bavaria-coring-1.jpg){fig-align="center" fig-alt="Selfie of six members of the coring team on the coring platform Eva on a lake in evening light."}
+
+![Sunny and calm moments on Lake Wallersee.](../../Materials/photos/2026-austria-bavaria-coring-2.jpg){fig-align="center" fig-alt="Aerial view of the coring platform on the calm, mirror-like surface of Lake Wallersee, with hills and mountains in the background."}
+
+![Setting up the coring platform Eva at the lakeshore—like puzzle pieces, all components fit into a single van.](../../Materials/photos/2026-austria-bavaria-coring-3.jpg){fig-align="center" fig-alt="Aerial view of team members assembling the floats of the coring platform Eva next to a van and an inflatable boat at the lakeshore."}
+
+![Peak summertime on Lake Staffelsee, with the coring platform Eva ready for deployment under calm conditions.](../../Materials/photos/2026-austria-bavaria-coring-4.jpg){fig-align="center" fig-alt="Team members standing on the coring platform Eva with its tripod on Lake Staffelsee, with mountains and clouds in the background."}
+
+![Snowy and windy conditions during the first field test of the coring platform Eva.](../../Materials/photos/2026-austria-bavaria-coring-5.jpg){fig-align="center" fig-alt="Aerial view of the coring platform Eva and an inflatable boat on dark, wind-rippled water."}
+
+*Photo credit: Marcel-Luciano Ortler.*
