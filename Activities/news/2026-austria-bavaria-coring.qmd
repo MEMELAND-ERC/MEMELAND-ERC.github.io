@@ -9,7 +9,9 @@ categories: [uit, eawag, salzburg, fieldwork, coring]
 sidebar: false
 ---
 
-It began with a test of our newly built coring platform “Eva” and has turned into more than 20 lakes cored across Austria and Bavaria one year later. At most lakes we recovered at least 3 m of sediment, and many sediment cores are longer. In total more than 60 m of core were secured, taken from water depths of up to 40 m, and in all kinds of weather conditions, including thunderstorms and snow drift.
+It began with a test of our newly built coring platform “Eva” and has turned into more than 20 lakes cored across Austria and Bavaria one year later.
+At most lakes we recovered at least 3 m of sediment, and many sediment cores are longer.
+In total more than 60 m of core were secured, taken from water depths of up to 40 m, and in all kinds of weather conditions, including thunderstorms and snow drift.
 
 ::: {.callout-note}
 ## Key Information
@@ -21,19 +23,32 @@ It began with a test of our newly built coring platform “Eva” and has turned
 
 ## Austria
 
-The first field week took place in the surroundings of Salzburg to test the platform and train the coring team. With the help of Tobias Schneider (Eawag) and Lucas Elliott (UiT), we successfully cored four lakes: Hintersee, Mattsee, Obertrumer See, and Wallersee. In late April, we continued coring with three lakes in Carinthia, including Längsee next to the former St. George’s Abbey, a region that differs both climatically and culturally from the sites north of the Alps. Further lakes in Upper Austria followed, including Lake Hallstatt and Irrsee.
+The first field week took place in the surroundings of Salzburg to test the platform and train the coring team.
+With the help of Tobias Schneider (Eawag) and Lucas Elliott (UiT), we successfully cored four lakes: Hintersee, Mattsee, Obertrumer See, and Wallersee.
+In late April, we continued coring with three lakes in Carinthia, including Längsee next to the former St. George’s Abbey, a region that differs both climatically and culturally from the sites north of the Alps.
+Further lakes in Upper Austria followed, including Lake Hallstatt and Irrsee.
 
 ## Germany
 
-In mid-May we recovered two cores of more than 4 m from Tiefer See at Maulbronn, a lake created by the monks of Maulbronn Abbey. The lake is scheduled to be partially dredged so one of the cores will be stored to preserve the sedimentary archive for future investigations. In mid-July, five lakes in Bavaria were cored in one week, including Staffelsee near the Murnauer Moos and the Osterseen, a lake system with many small internal basins. For many of these lakes, our investigations will produce the first sedimentary records. Second and third Bavarian campaigns followed in autumn, covering a transect from Füssen towards Chiemsee and the Salzburg region.
+In mid-May we recovered two cores of more than 4 m from Tiefer See at Maulbronn, a lake created by the monks of Maulbronn Abbey.
+The lake is scheduled to be partially dredged so one of the cores will be stored to preserve the sedimentary archive for future investigations.
+In mid-July, five lakes in Bavaria were cored in one week, including Staffelsee near the Murnauer Moos and the Osterseen, a lake system with many small internal basins.
+For many of these lakes, our investigations will produce the first sedimentary records.
+Second and third Bavarian campaigns followed in autumn, covering a transect from Füssen towards Chiemsee and the Salzburg region.
 
 ## In the field
 
-The lakes cored differed a lot in size, depth and origin, and so did their sediments. Very shallow lakes with less than 1 m of water depth turned out to be the most challenging for coring. After opening the cores we recovered a range of sediment, from very dark, almost black deposits to light grey layers and organic-rich, peaty intervals. Pipe cutters proved very helpful for handling the cores in the field. The coring platform underwent several modifications along the way to cope with different lake sizes and conditions. We also had to reschedule our initial fieldwork plan as protective measures due to the invasive Quagga Mussel required strict cleaning and drying of the equipment between consecutive coring campaigns.
+The lakes cored differed a lot in size, depth and origin, and so did their sediments.
+Very shallow lakes with less than 1 m of water depth turned out to be the most challenging for coring.
+After opening the cores we recovered a range of sediment, from very dark, almost black deposits to light grey layers and organic-rich, peaty intervals.
+Pipe cutters proved very helpful for handling the cores in the field.
+The coring platform underwent several modifications along the way to cope with different lake sizes and conditions.
+We also had to reschedule our initial fieldwork plan as protective measures due to the invasive Quagga Mussel required strict cleaning and drying of the equipment between consecutive coring campaigns.
 
 ## Thanks
 
-None of this would have been possible without the many helping hands: PhD students from our own university and from partner institutions, and colleagues from TUM Munich (including the Limnologische Forschungsstation Iffeldorf), the University of Jena, Eawag, and UiT The Arctic University of Norway in Tromsø. Thank you!
+None of this would have been possible without the many helping hands: PhD students from our own university and from partner institutions, and colleagues from TUM Munich (including the Limnologische Forschungsstation Iffeldorf), the University of Jena, Eawag, and UiT The Arctic University of Norway in Tromsø.
+Thank you!
 
 ## Photos
 
